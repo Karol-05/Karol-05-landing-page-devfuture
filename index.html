@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevFuture | Landing Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+
+    <h2 class="logo">DevFuture</h2>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cep">Consulta CEP</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<section class="hero" id="home">
+
+  <div class="container hero-content">
+
+    <div class="hero-text">
+
+      <h1>Transforme suas ideias em realidade.</h1>
+
+      <p>
+        Desenvolvemos páginas modernas utilizando HTML, CSS e JavaScript.
+        Simples, rápidas e responsivas.
+      </p>
+
+      <button id="btnInscricao">
+        Inscreva-se
+      </button>
+
+    </div>
+
+    <div class="hero-image">
+      <img
+      src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=80" alt="Desenvolvimento Web"
+      alt="Programação">
+    </div>
+
+  </div>
+
+</section>
+
+<section class="sobre" id="sobre">
+
+<div class="container">
+
+<h2>Por que escolher a DevFuture?</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🚀 Desenvolvimento</h3>
+
+<p>
+Criamos sites rápidos, modernos e com as melhores práticas do mercado.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📱 Responsivo</h3>
+
+<p>
+Seu site funciona perfeitamente em computadores, tablets e celulares.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>⚡ Performance</h3>
+
+<p>
+Projetos leves, rápidos e preparados para oferecer a melhor experiência.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cep" id="cep">
+
+<div class="container">
+
+<h2>Consulta de CEP</h2>
+
+<p>
+Digite seu CEP para preencher automaticamente o endereço.
+</p>
+
+<input
+type="text"
+id="cepInput"
+placeholder="Digite o CEP">
+
+<div class="resultado">
+
+<input
+type="text"
+id="rua"
+placeholder="Rua"
+readonly>
+
+<input
+type="text"
+id="bairro"
+placeholder="Bairro"
+readonly>
+
+<input
+type="text"
+id="cidade"
+placeholder="Cidade"
+readonly>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contato" id="contato">
+
+<div class="container">
+
+<h2>Entre em contato</h2>
+
+<form id="formContato">
+
+<input
+type="text"
+placeholder="Seu nome"
+required>
+
+<input
+type="email"
+placeholder="Seu e-mail"
+required>
+
+<textarea
+placeholder="Sua mensagem"
+required></textarea>
+
+<button type="submit">
+Enviar mensagem
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 DevFuture • Todos os direitos reservados.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
